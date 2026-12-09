@@ -184,12 +184,12 @@ footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-si
 <p class="sub">I built 6-DOF flight dynamics models in MATLAB/Simulink and developed cascaded PID controllers with VTOL flight-mode switching, verified through X-Plane simulation. These are step-response results from the simulation, with commands in orange and the aircraft response in blue.</p>
 
 <div class="grid">
-<figure><img src="roll.png" alt="Roll angle step response to a 25 degree command" loading="lazy"><figcaption>Roll: 25° command. The response settles around the command within about 1 s.</figcaption></figure>
-<figure><img src="pitch.png" alt="Pitch angle step response to a 10 degree command" loading="lazy"><figcaption>Pitch: 10° command, tracked to within about 1° after the initial rise.</figcaption></figure>
-<figure><img src="yaw.png" alt="Yaw angle response to a 5 degree command" loading="lazy"><figcaption>Yaw: 5° heading command.</figcaption></figure>
-<figure><img src="pitch-rudder.png" alt="Pitch hold at 0 degrees" loading="lazy"><figcaption>Pitch hold at 0°, staying within about 1° of the command.</figcaption></figure>
-<figure><img src="ruddervators.png" alt="Left and right ruddervator deflections over time" loading="lazy"><figcaption>Left and right ruddervator deflections during the pitch hold.</figcaption></figure>
-<figure><img src="trajectory.png" alt="Simulated aircraft trajectory with body axes" loading="lazy"><figcaption>Simulated trajectory with body axes (North vs. Up).</figcaption></figure>
+<figure><img src="trajectory.png" alt="Simulated aircraft trajectory with body axes" loading="lazy"><figcaption>Hand-launch simulation: trajectory with body axes (North vs. Up).</figcaption></figure>
+<figure><img src="roll.png" alt="Roll angle step response to a 25 degree command" loading="lazy"><figcaption>Roll: 25° command. The response reaches the command in about 1 s and stays close to it.</figcaption></figure>
+<figure><img src="pitch.png" alt="Pitch angle step response to a 10 degree command" loading="lazy"><figcaption>Pitch: 10° command, followed to within about 1° after the initial rise.</figcaption></figure>
+<figure><img src="yaw.png" alt="Yaw angle response to a 5 degree command" loading="lazy"><figcaption>Yaw: 5° command, which the ruddervators must produce enough force to follow.</figcaption></figure>
+<figure><img src="pitch-rudder.png" alt="Pitch hold at 0 degrees" loading="lazy"><figcaption>Pitch held at 0° while the 5° yaw command is applied. Pitch stays within about 1° of zero.</figcaption></figure>
+<figure><img src="ruddervators.png" alt="Left and right ruddervator deflections over time" loading="lazy"><figcaption>Left and right ruddervator deflections during the yaw command, which keep pitch and yaw stable.</figcaption></figure>
 </div>
 </div></section>
 
