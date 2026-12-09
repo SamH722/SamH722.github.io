@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sam Hong | Aerospace Engineering Portfolio</title>
+<meta name="description" content="Portfolio of Geonyeong (Sam) Hong, aerospace engineering student at NC State: blended wing body VTOL UAV, FlightStream CFD, and 6-DOF flight dynamics and control.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eef1f4;--card:#fff;--ink:#12203a;--mute:#566176;--line:#cdd5e0;--sig:#d9480f;--sig-ink:#a63608}
+@media (prefers-color-scheme:dark){:root{--paper:#0e1626;--card:#16213a;--ink:#e8edf6;--mute:#9aa7bd;--line:#2a3856;--sig:#ff7a3d;--sig-ink:#ffa070}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 "Public Sans",system-ui,sans-serif}
+img{max-width:100%;display:block}
+a{color:var(--sig-ink)}
+a:focus-visible{outline:3px solid var(--sig);outline-offset:3px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:1.5rem;align-items:center;min-height:3.25rem;overflow-x:auto;white-space:nowrap}
+nav b{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;font-size:.95rem;font-weight:500}
+nav a:hover{color:var(--sig-ink);text-decoration:underline}
+.hero{padding:3.5rem 0 2.5rem}
+.hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:800;letter-spacing:-.03em}
+.hero h1 span{display:block;color:var(--sig)}
+.hero p.lead{font-size:1.2rem;max-width:34rem;margin:1.25rem 0 1.75rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.7rem 1.2rem;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.primary{background:var(--sig);border-color:var(--sig);color:#fff}
+.btn:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.hero figure{margin:0}
+.hero figure img{border-radius:6px;border:1px solid var(--line)}
+figcaption{font-size:.88rem;color:var(--mute);margin-top:.5rem}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-.02em;margin-bottom:.5rem}
+.sub{color:var(--mute);max-width:42rem;margin:0 0 2rem}
+.about{display:grid;grid-template-columns:200px 1fr;gap:2rem;align-items:start}
+.about img{border-radius:6px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:1.5rem}
+.facts div{border-left:3px solid var(--sig);padding-left:.8rem}
+.facts dt{font-weight:600}
+.facts dd{margin:0;color:var(--mute);font-size:.95rem}
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1px solid var(--line);background:var(--card);margin:0 0 2.5rem}
+.spec div{padding:1rem;border-right:1px solid var(--line)}
+.spec div:last-child{border-right:0}
+.spec b{display:block;font:800 1.6rem "Bricolage Grotesque",sans-serif}
+.spec span{color:var(--mute);font-size:.9rem}
+.step{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;margin:0 0 3rem}
+.step.flip>div:first-child{order:2}
+.step h3{font-size:1.5rem;margin-bottom:.6rem}
+.step p{margin:.4rem 0}
+.step img,.grid img{border:1px solid var(--line);border-radius:4px;background:#fff;width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;margin:1rem 0 2rem}
+.grid figure{margin:0}
+.grid.three{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.tbl{overflow-x:auto;margin:1rem 0 2rem}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:.95rem}
+th,td{padding:.55rem .8rem;border:1px solid var(--line);text-align:left}
+th{background:var(--ink);color:var(--paper)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);background:var(--card);padding:.3rem .7rem;border-radius:999px;font-size:.92rem}
+h3.group{font-size:1.25rem;margin:1.5rem 0 .25rem}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-size:.92rem}
+@media (max-width:760px){.hero-grid,.about,.step{grid-template-columns:1fr}.step.flip>div:first-child{order:0}.about img{max-width:200px}.spec div{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<nav aria-label="Primary"><div class="wrap">
+<b>Sam Hong</b>
+<a href="#about">About</a><a href="#bwb">BWB-240</a><a href="#dynamics">Flight dynamics</a><a href="#capstone">Capstone</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header class="hero"><div class="wrap hero-grid">
+<div>
+<h1>Sam Hong<span>Aerospace engineer in training</span></h1>
+<p class="lead">I design, simulate, and fly UAVs. My work covers blended wing body geometry, CFD, 6-DOF flight dynamics, and the hardware that makes it all fly.</p>
+<div class="btns">
+<a class="btn primary" href="assets/Sam_Hong_Resume.pdf">Download resume</a>
+<a class="btn" href="#bwb">See the BWB-240</a>
+</div>
+</div>
+<figure><img src="assets/bwb-final.jpg" alt="The assembled BWB-240 blended wing body VTOL aircraft with eight lift motors on four booms" width="1100" height="825">
+<figcaption>BWB-240: eight-foot, coaxial VTOL, fully 3D-printed.</figcaption></figure>
+</div></header>
+
+<section id="about"><div class="wrap">
+<h2>About</h2>
+<div class="about">
+<img src="assets/headshot.jpg" alt="Portrait of Sam Hong" width="300" height="375">
+<div>
+<p>I'm a B.S. Aerospace Engineering student at North Carolina State University (expected May 2027, 3.83 GPA). I'm drawn to the full path from concept to flight: sizing a design, checking it in simulation, writing the controller, and then testing it outdoors.</p>
+<p>This summer I was a UAV engineering research intern at Oklahoma State University in Tulsa, working in the Simulation to Flight Applied Research (S²FAR) Laboratory.</p>
+<dl class="facts">
+<div><dt>Oklahoma State University, Tulsa</dt><dd>UAV Engineering Research Intern, June to July 2026</dd></div>
+<div><dt>NC State</dt><dd>Undergraduate Research Assistant, January to May 2026</dd></div>
+<div><dt>Aerial Robotics Club</dt><dd>Treasurer and Airframe subteam member</dd></div>
+</dl>
+</div>
+</div>
+</div></section>
+
+<section id="bwb"><div class="wrap">
+<h2>BWB-240: blended wing body lift + cruise UAV</h2>
+<p class="sub">Oklahoma State University in Tulsa, S²FAR Laboratory. A team project with Daniela Durango, Alex Tucker, and Juan Gandara, advised by Dr. Anthony Comer, Pratibha Bhandari, and Zachary Atkinson. My part covered the outer mold line, the nTop-to-FlightStream workflow, flight dynamics and control, and hardware integration.</p>
+
+<div class="spec" role="list">
+<div role="listitem"><b>32.78 lb</b><span>Maximum takeoff weight</span></div>
+<div role="listitem"><b>60 kt</b><span>Cruise speed</span></div>
+<div role="listitem"><b>60 km</b><span>Cruise range</span></div>
+<div role="listitem"><b>5 min</b><span>Hover time</span></div>
+</div>
+
+<div class="step">
+<div>
+<h3>Outer mold line in nTop</h3>
+<p>A constraint analysis of the mission requirements set the design parameters. From them I built the Class II BWB outer mold line as an implicit model in nTop, then sized propulsion and batteries to meet the mission.</p>
+<p>I also automated the transfer of geometry from nTop to FlightStream so each design iteration could be analyzed without manual rework.</p>
+</div>
+<figure style="margin:0"><img src="assets/ntop.png" alt="Transparent view of the BWB-240 model showing internal components and eight lift propellers" loading="lazy"><figcaption>BWB-240 model with internals and lift propellers.</figcaption></figure>
+</div>
+
+<div class="step flip">
+<div>
+<h3>Aerodynamics in FlightStream</h3>
+<p>I compared several root airfoil configurations within the wing blend and picked the one with the best aerodynamic performance. The chosen blend is LA 2573 to NACA 23112 to NACA 4415.</p>
+<p>Alpha and beta sweeps give lift, drag, L/D, and pitching moment versus angle of attack, plus rolling and yawing moments versus sideslip.</p>
+</div>
+<figure style="margin:0"><img src="assets/fs-cp.png" alt="FlightStream surface pressure coefficient on the BWB-240" loading="lazy"><figcaption>Surface pressure coefficient from FlightStream.</figcaption></figure>
+</div>
+
+<div class="grid">
+<figure><img src="assets/airfoil.jpg" alt="Plots of lift, drag, L/D and pitching moment coefficients versus angle of attack" loading="lazy"><figcaption>C<sub>L</sub>, C<sub>D</sub>, L/D, and C<sub>m</sub> versus angle of attack for the selected blend.</figcaption></figure>
+<figure><img src="assets/sideslip.png" alt="Rolling and yawing moment coefficients versus sideslip angle at three angles of attack" loading="lazy"><figcaption>Rolling and yawing moment versus sideslip at α = −3°, 0°, and 3°.</figcaption></figure>
+</div>
+
+<h3 class="group">Root airfoil trade study</h3>
+<div class="tbl"><table>
+<thead><tr><th>Airfoil configuration</th><th>AoA @ C<sub>L</sub> = 0.3 (deg)</th><th>C<sub>m</sub> @ C<sub>L</sub> = 0.3</th><th>L/D @ cruise AoA</th></tr></thead>
+<tbody>
+<tr><td>LA2573 – TL54 – NACA4415</td><td>2.5</td><td>−0.0388</td><td>21.1</td></tr>
+<tr><td>LA2573 – LA2573 – NACA4415</td><td>3.3</td><td>0.00944</td><td>20.7</td></tr>
+<tr><td>LA2573 – NACA2414 – NACA4415</td><td>2.2</td><td>−0.0528</td><td>19.1</td></tr>
+<tr><td>LA2573 – Eppler331 – NACA4415</td><td>3.4</td><td>0.00769</td><td>19.5</td></tr>
+<tr><td>LA2573 – Eppler635 – NACA4415</td><td>3.8</td><td>0.0276</td><td>19.5</td></tr>
+<tr><td>LA2573 – NACA23112 – NACA4415</td><td>3.2</td><td>−0.00482</td><td>18.9</td></tr>
+</tbody></table></div>
+
+<div class="step">
+<div>
+<h3>Hardware and avionics</h3>
+<p>I worked with AeroVision Industries on assembly and avionics integration of the fully 3D-printed airframe: eight motors and ESCs, servos, a Pixhawk-class flight controller, GPS, telemetry, and a rangefinder.</p>
+<p>A thrust test of the lift propulsors confirmed the motor and propeller selection before flight.</p>
+</div>
+<figure style="margin:0"><img src="assets/avionics.jpg" alt="BWB-240 lifting surfaces, motors, ESCs and avionics laid out on a floor before assembly" loading="lazy"><figcaption>Lifting surfaces and avionics before integration.</figcaption></figure>
+</div>
+
+<h3 class="group">Research poster</h3>
+<p class="sub">The poster summarizes the project: methodology, results, and conclusions. <a href="assets/poster.png">Open the full-size poster</a>.</p>
+<a href="assets/poster.png"><img src="assets/poster.png" alt="Research poster: Design, Simulation and Flight Testing of a Blended Wing Body Lift + Cruise UAV" loading="lazy" style="border:1px solid var(--line);border-radius:4px"></a>
+</div></section>
+
+<section id="dynamics"><div class="wrap">
+<h2>6-DOF flight dynamics and control</h2>
+<p class="sub">I built 6-DOF flight dynamics models in MATLAB/Simulink and developed cascaded PID controllers with VTOL flight-mode switching, verified through X-Plane simulation. These are step-response results from the simulation, with commands in orange and the aircraft response in blue.</p>
+
+<div class="grid">
+<figure><img src="assets/roll.png" alt="Roll angle step response to a 25 degree command" loading="lazy"><figcaption>Roll: 25° command. The response settles around the command within about 1 s.</figcaption></figure>
+<figure><img src="assets/pitch.png" alt="Pitch angle step response to a 10 degree command" loading="lazy"><figcaption>Pitch: 10° command, tracked to within about 1° after the initial rise.</figcaption></figure>
+<figure><img src="assets/yaw.png" alt="Yaw angle response to a 5 degree command" loading="lazy"><figcaption>Yaw: 5° heading command.</figcaption></figure>
+<figure><img src="assets/pitch-rudder.png" alt="Pitch hold at 0 degrees" loading="lazy"><figcaption>Pitch hold at 0°, staying within about 1° of the command.</figcaption></figure>
+<figure><img src="assets/ruddervators.png" alt="Left and right ruddervator deflections over time" loading="lazy"><figcaption>Left and right ruddervator deflections during the pitch hold.</figcaption></figure>
+<figure><img src="assets/trajectory.png" alt="Simulated aircraft trajectory with body axes" loading="lazy"><figcaption>Simulated trajectory with body axes (North vs. Up).</figcaption></figure>
+</div>
+</div></section>
+
+<section id="capstone"><div class="wrap">
+<h2>Senior capstone: UAS for power line inspection</h2>
+<p class="sub">NC State, August 2026 to present. I'm evaluating the aerodynamic feasibility of a fixed-wing UAS for autonomous power line inspection using XFOIL, FlightStream, and ANSYS Fluent. A 6-DOF Simulink model checks hand-launch feasibility and the control authority of the control surfaces, including ruddervators. A subscale prototype has been built and flight-tested, showing that hand launch works.</p>
+<h3 class="group">FlightStream control surface cases</h3>
+<div class="grid three">
+<figure><img src="assets/fs-aileron.png" alt="FlightStream pressure coefficient with aileron deflected" loading="lazy"><figcaption>Aileron deflection.</figcaption></figure>
+<figure><img src="assets/fs-elevator.png" alt="FlightStream pressure coefficient with elevator deflected down" loading="lazy"><figcaption>Elevator down.</figcaption></figure>
+<figure><img src="assets/fs-flap.png" alt="FlightStream pressure coefficient with flaps deployed" loading="lazy"><figcaption>Flap deployed.</figcaption></figure>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<h3 class="group">Design and simulation</h3>
+<ul class="tags"><li>nTop</li><li>OpenVSP</li><li>FlightStream</li><li>XFOIL</li><li>ANSYS Fluent</li><li>X-Plane</li><li>Blender</li><li>SolidWorks</li><li>Fusion 360</li><li>OnShape</li></ul>
+<h3 class="group">Controls and analysis</h3>
+<ul class="tags"><li>MATLAB/Simulink</li><li>6-DOF modeling</li><li>Cascaded PID</li><li>Stability and control</li><li>SITL</li><li>Pixhawk integration</li></ul>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p class="sub">Open to internships and research opportunities in UAV design, flight controls, and aerodynamics.</p>
+<div class="btns">
+<a class="btn primary" href="mailto:geonyeonghong94@gmail.com">geonyeonghong94@gmail.com</a>
+<a class="btn" href="assets/Sam_Hong_Resume.pdf">Resume (PDF)</a>
+</div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Geonyeong (Sam) Hong. BWB-240 work with the S²FAR Laboratory at Oklahoma State University.</div></footer>
+</body>
+</html>
