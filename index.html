@@ -26,8 +26,8 @@ nav a{color:var(--ink);text-decoration:none;font-size:.95rem;font-weight:500}
 nav a:hover{color:var(--sig-ink);text-decoration:underline}
 .hero{padding:3.5rem 0 2.5rem}
 .hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:2.5rem;align-items:center}
-.hero h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:800;letter-spacing:-.03em}
-.hero h1 span{display:block;color:var(--sig)}
+.hero h1{font-size:clamp(2.2rem,5.5vw,4rem);font-weight:800;letter-spacing:-.03em}
+.namerow{display:flex;align-items:center;gap:1.25rem}.me{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:3px solid var(--sig);flex:none}.hero h1 span{display:block;color:var(--sig)}
 .hero p.lead{font-size:1.2rem;max-width:34rem;margin:1.25rem 0 1.75rem}
 .btns{display:flex;flex-wrap:wrap;gap:.75rem}
 .btn{display:inline-block;padding:.7rem 1.2rem;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
@@ -77,21 +77,21 @@ footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-si
 
 <header class="hero"><div class="wrap hero-grid">
 <div>
-<h1>Sam Hong<span>Aerospace engineer in training</span></h1>
+<div class="namerow"><img class="me" src="headshot.jpg" alt="Sam Hong" width="120" height="120"><h1>Sam Hong<span>Aerospace engineer in training</span></h1></div>
 <p class="lead">I design, simulate, and fly UAVs. My work covers blended wing body geometry, CFD, 6-DOF flight dynamics, and the hardware that makes it all fly.</p>
 <div class="btns">
-<a class="btn primary" href="assets/Sam_Hong_Resume.pdf">Download resume</a>
+<a class="btn primary" href="Sam_Hong_Resume.pdf">Download resume</a>
 <a class="btn" href="#bwb">See the BWB-240</a>
 </div>
 </div>
-<figure><img src="assets/bwb-final.jpg" alt="The assembled BWB-240 blended wing body VTOL aircraft with eight lift motors on four booms" width="1100" height="825">
+<figure><img src="bwb-final.jpg" alt="The assembled BWB-240 blended wing body VTOL aircraft with eight lift motors on four booms" width="1100" height="825">
 <figcaption>BWB-240: eight-foot, coaxial VTOL, fully 3D-printed.</figcaption></figure>
 </div></header>
 
 <section id="about"><div class="wrap">
 <h2>About</h2>
 <div class="about">
-<img src="assets/headshot.jpg" alt="Portrait of Sam Hong" width="300" height="375">
+<img src="headshot.jpg" alt="Portrait of Sam Hong" width="300" height="375">
 <div>
 <p>I'm a B.S. Aerospace Engineering student at North Carolina State University (expected May 2027, 3.83 GPA). I'm drawn to the full path from concept to flight: sizing a design, checking it in simulation, writing the controller, and then testing it outdoors.</p>
 <p>This summer I was a UAV engineering research intern at Oklahoma State University in Tulsa, working in the Simulation to Flight Applied Research (S²FAR) Laboratory.</p>
@@ -121,7 +121,7 @@ footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-si
 <p>A constraint analysis of the mission requirements set the design parameters. From them I built the Class II BWB outer mold line as an implicit model in nTop, then sized propulsion and batteries to meet the mission.</p>
 <p>I also automated the transfer of geometry from nTop to FlightStream so each design iteration could be analyzed without manual rework.</p>
 </div>
-<figure style="margin:0"><img src="assets/ntop.png" alt="Transparent view of the BWB-240 model showing internal components and eight lift propellers" loading="lazy"><figcaption>BWB-240 model with internals and lift propellers.</figcaption></figure>
+<figure style="margin:0"><img src="ntop.png" alt="Transparent view of the BWB-240 model showing internal components and eight lift propellers" loading="lazy"><figcaption>BWB-240 model with internals and lift propellers.</figcaption></figure>
 </div>
 
 <div class="step flip">
@@ -130,12 +130,12 @@ footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-si
 <p>I compared several root airfoil configurations within the wing blend and picked the one with the best aerodynamic performance. The chosen blend is LA 2573 to NACA 23112 to NACA 4415.</p>
 <p>Alpha and beta sweeps give lift, drag, L/D, and pitching moment versus angle of attack, plus rolling and yawing moments versus sideslip.</p>
 </div>
-<figure style="margin:0"><img src="assets/fs-cp.png" alt="FlightStream surface pressure coefficient on the BWB-240" loading="lazy"><figcaption>Surface pressure coefficient from FlightStream.</figcaption></figure>
+<figure style="margin:0"><img src="fs-cp.png" alt="FlightStream surface pressure coefficient on the BWB-240" loading="lazy"><figcaption>Surface pressure coefficient from FlightStream.</figcaption></figure>
 </div>
 
 <div class="grid">
-<figure><img src="assets/airfoil.jpg" alt="Plots of lift, drag, L/D and pitching moment coefficients versus angle of attack" loading="lazy"><figcaption>C<sub>L</sub>, C<sub>D</sub>, L/D, and C<sub>m</sub> versus angle of attack for the selected blend.</figcaption></figure>
-<figure><img src="assets/sideslip.png" alt="Rolling and yawing moment coefficients versus sideslip angle at three angles of attack" loading="lazy"><figcaption>Rolling and yawing moment versus sideslip at α = −3°, 0°, and 3°.</figcaption></figure>
+<figure><img src="airfoil.jpg" alt="Plots of lift, drag, L/D and pitching moment coefficients versus angle of attack" loading="lazy"><figcaption>C<sub>L</sub>, C<sub>D</sub>, L/D, and C<sub>m</sub> versus angle of attack for the selected blend.</figcaption></figure>
+<figure><img src="sideslip.png" alt="Rolling and yawing moment coefficients versus sideslip angle at three angles of attack" loading="lazy"><figcaption>Rolling and yawing moment versus sideslip at α = −3°, 0°, and 3°.</figcaption></figure>
 </div>
 
 <h3 class="group">Root airfoil trade study</h3>
@@ -156,12 +156,12 @@ footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-si
 <p>I worked with AeroVision Industries on assembly and avionics integration of the fully 3D-printed airframe: eight motors and ESCs, servos, a Pixhawk-class flight controller, GPS, telemetry, and a rangefinder.</p>
 <p>A thrust test of the lift propulsors confirmed the motor and propeller selection before flight.</p>
 </div>
-<figure style="margin:0"><img src="assets/avionics.jpg" alt="BWB-240 lifting surfaces, motors, ESCs and avionics laid out on a floor before assembly" loading="lazy"><figcaption>Lifting surfaces and avionics before integration.</figcaption></figure>
+<figure style="margin:0"><img src="avionics.jpg" alt="BWB-240 lifting surfaces, motors, ESCs and avionics laid out on a floor before assembly" loading="lazy"><figcaption>Lifting surfaces and avionics before integration.</figcaption></figure>
 </div>
 
 <h3 class="group">Research poster</h3>
-<p class="sub">The poster summarizes the project: methodology, results, and conclusions. <a href="assets/poster.png">Open the full-size poster</a>.</p>
-<a href="assets/poster.png"><img src="assets/poster.png" alt="Research poster: Design, Simulation and Flight Testing of a Blended Wing Body Lift + Cruise UAV" loading="lazy" style="border:1px solid var(--line);border-radius:4px"></a>
+<p class="sub">The poster summarizes the project: methodology, results, and conclusions. <a href="poster.png">Open the full-size poster</a>.</p>
+<a href="poster.png"><img src="poster.png" alt="Research poster: Design, Simulation and Flight Testing of a Blended Wing Body Lift + Cruise UAV" loading="lazy" style="border:1px solid var(--line);border-radius:4px"></a>
 </div></section>
 
 <section id="dynamics"><div class="wrap">
@@ -169,12 +169,12 @@ footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-si
 <p class="sub">I built 6-DOF flight dynamics models in MATLAB/Simulink and developed cascaded PID controllers with VTOL flight-mode switching, verified through X-Plane simulation. These are step-response results from the simulation, with commands in orange and the aircraft response in blue.</p>
 
 <div class="grid">
-<figure><img src="assets/roll.png" alt="Roll angle step response to a 25 degree command" loading="lazy"><figcaption>Roll: 25° command. The response settles around the command within about 1 s.</figcaption></figure>
-<figure><img src="assets/pitch.png" alt="Pitch angle step response to a 10 degree command" loading="lazy"><figcaption>Pitch: 10° command, tracked to within about 1° after the initial rise.</figcaption></figure>
-<figure><img src="assets/yaw.png" alt="Yaw angle response to a 5 degree command" loading="lazy"><figcaption>Yaw: 5° heading command.</figcaption></figure>
-<figure><img src="assets/pitch-rudder.png" alt="Pitch hold at 0 degrees" loading="lazy"><figcaption>Pitch hold at 0°, staying within about 1° of the command.</figcaption></figure>
-<figure><img src="assets/ruddervators.png" alt="Left and right ruddervator deflections over time" loading="lazy"><figcaption>Left and right ruddervator deflections during the pitch hold.</figcaption></figure>
-<figure><img src="assets/trajectory.png" alt="Simulated aircraft trajectory with body axes" loading="lazy"><figcaption>Simulated trajectory with body axes (North vs. Up).</figcaption></figure>
+<figure><img src="roll.png" alt="Roll angle step response to a 25 degree command" loading="lazy"><figcaption>Roll: 25° command. The response settles around the command within about 1 s.</figcaption></figure>
+<figure><img src="pitch.png" alt="Pitch angle step response to a 10 degree command" loading="lazy"><figcaption>Pitch: 10° command, tracked to within about 1° after the initial rise.</figcaption></figure>
+<figure><img src="yaw.png" alt="Yaw angle response to a 5 degree command" loading="lazy"><figcaption>Yaw: 5° heading command.</figcaption></figure>
+<figure><img src="pitch-rudder.png" alt="Pitch hold at 0 degrees" loading="lazy"><figcaption>Pitch hold at 0°, staying within about 1° of the command.</figcaption></figure>
+<figure><img src="ruddervators.png" alt="Left and right ruddervator deflections over time" loading="lazy"><figcaption>Left and right ruddervator deflections during the pitch hold.</figcaption></figure>
+<figure><img src="trajectory.png" alt="Simulated aircraft trajectory with body axes" loading="lazy"><figcaption>Simulated trajectory with body axes (North vs. Up).</figcaption></figure>
 </div>
 </div></section>
 
@@ -183,9 +183,9 @@ footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-si
 <p class="sub">NC State, August 2026 to present. I'm evaluating the aerodynamic feasibility of a fixed-wing UAS for autonomous power line inspection using XFOIL, FlightStream, and ANSYS Fluent. A 6-DOF Simulink model checks hand-launch feasibility and the control authority of the control surfaces, including ruddervators. A subscale prototype has been built and flight-tested, showing that hand launch works.</p>
 <h3 class="group">FlightStream control surface cases</h3>
 <div class="grid three">
-<figure><img src="assets/fs-aileron.png" alt="FlightStream pressure coefficient with aileron deflected" loading="lazy"><figcaption>Aileron deflection.</figcaption></figure>
-<figure><img src="assets/fs-elevator.png" alt="FlightStream pressure coefficient with elevator deflected down" loading="lazy"><figcaption>Elevator down.</figcaption></figure>
-<figure><img src="assets/fs-flap.png" alt="FlightStream pressure coefficient with flaps deployed" loading="lazy"><figcaption>Flap deployed.</figcaption></figure>
+<figure><img src="fs-aileron.png" alt="FlightStream pressure coefficient with aileron deflected" loading="lazy"><figcaption>Aileron deflection.</figcaption></figure>
+<figure><img src="fs-elevator.png" alt="FlightStream pressure coefficient with elevator deflected down" loading="lazy"><figcaption>Elevator down.</figcaption></figure>
+<figure><img src="fs-flap.png" alt="FlightStream pressure coefficient with flaps deployed" loading="lazy"><figcaption>Flap deployed.</figcaption></figure>
 </div>
 </div></section>
 
@@ -202,10 +202,20 @@ footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-si
 <p class="sub">Open to internships and research opportunities in UAV design, flight controls, and aerodynamics.</p>
 <div class="btns">
 <a class="btn primary" href="mailto:geonyeonghong94@gmail.com">geonyeonghong94@gmail.com</a>
-<a class="btn" href="assets/Sam_Hong_Resume.pdf">Resume (PDF)</a>
+<a class="btn" href="Sam_Hong_Resume.pdf">Resume (PDF)</a>
 </div>
 </div></section>
 
 <footer><div class="wrap">© 2026 Geonyeong (Sam) Hong. BWB-240 work with the S²FAR Laboratory at Oklahoma State University.</div></footer>
+<script>
+document.querySelectorAll('img').forEach(function(i){
+  i.addEventListener('error',function(){
+    if(i.dataset.retry)return;i.dataset.retry=1;
+    var src=i.getAttribute('src');
+    i.src=src.indexOf('assets/')===0?src.slice(7):'assets/'+src;
+  });
+  if(i.complete&&i.naturalWidth===0){i.dispatchEvent(new Event('error'))}
+});
+</script>
 </body>
 </html>
