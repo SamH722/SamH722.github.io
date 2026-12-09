@@ -57,7 +57,7 @@ section>.wrap>h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spaci
 .step img,.grid img{border:1px solid var(--line);border-radius:4px;background:#fff;width:100%}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;margin:1rem 0 2rem}
 .grid figure{margin:0}
-.grid.three{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.grid .wide{grid-column:1/-1;max-width:900px;width:100%;margin:0 auto;text-align:center}.grid.three{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .tbl{overflow-x:auto;margin:1rem 0 2rem}
 table{border-collapse:collapse;width:100%;background:var(--card);font-size:.95rem}
 th,td{padding:.55rem .8rem;border:1px solid var(--line);text-align:left}
@@ -184,7 +184,7 @@ footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-si
 <p class="sub">I built 6-DOF flight dynamics models in MATLAB/Simulink and developed cascaded PID controllers with VTOL flight-mode switching, verified through X-Plane simulation. These are step-response results from the simulation, with commands in orange and the aircraft response in blue.</p>
 
 <div class="grid">
-<figure><img src="trajectory.png" alt="Simulated aircraft trajectory with body axes" loading="lazy"><figcaption>Hand-launch simulation: trajectory with body axes (North vs. Up).</figcaption></figure>
+<figure class="wide"><img src="trajectory.png" alt="Simulated aircraft trajectory with body axes" loading="lazy"><figcaption>Hand-launch simulation: trajectory with body axes (North vs. Up).</figcaption></figure>
 <figure><img src="roll.png" alt="Roll angle step response to a 25 degree command" loading="lazy"><figcaption>Roll: 25° command. The response reaches the command in about 1 s and stays close to it.</figcaption></figure>
 <figure><img src="pitch.png" alt="Pitch angle step response to a 10 degree command" loading="lazy"><figcaption>Pitch: 10° command, followed to within about 1° after the initial rise.</figcaption></figure>
 <figure><img src="yaw.png" alt="Yaw angle response to a 5 degree command" loading="lazy"><figcaption>Yaw: 5° command, which the ruddervators must produce enough force to follow.</figcaption></figure>
